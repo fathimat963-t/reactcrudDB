@@ -1,0 +1,44 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Fathima",
+      "email": "fathima@gmail.com",
+      "phone": "9876543210",
+      "department": "IT",
+      "designation": "Developer"
+    },
+    {
+      "id": "2",
+      "name": "Asawathy",
+      "email": "anu@gmail.com",
+      "phone": "9876543211",
+      "department": "HR",
+      "designation": "Manager"
+    },
+    {
+      "id": "3",
+      "name": "Abdulla",
+      "email": "abd@gmail.com",
+      "phone": "9876543212",
+      "department": "IT",
+      "designation": "Tester"
+    },
+    {
+      "id": "4",
+      "name": "Dairy",
+      "email": "dar@gmail.com",
+      "phone": "9876543213",
+      "department": "Sales",
+      "designation": "Executive"
+    },
+    {
+      "id": "5",
+      "name": "Arun",
+      "email": "arun@gmail.com",
+      "phone": "9876543214",
+      "department": "Finance",
+      "designation": "Accountant"
+    }
+  ]
+}
